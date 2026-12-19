@@ -1,0 +1,7 @@
+Model,Dataset,Accuracy
+Majority Class Baseline,Validation,0.16666666666666666
+Word TF-IDF + Logistic Regression,Validation,0.375
+Character TF-IDF + Logistic Regression,Validation,0.5
+Combined TF-IDF + Logistic Regression,Validation,0.4166666666666667
+Tuned Character TF-IDF + Logistic Regression,Validation,0.4166666666666667
+Sentence Transformer + Logistic Regression,Validation,0.4583333333333333

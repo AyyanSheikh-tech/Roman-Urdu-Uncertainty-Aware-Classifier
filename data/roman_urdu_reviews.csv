@@ -1,0 +1,121 @@
+id,message,label,misspelled,ambiguous
+1,"plz invioce pe company ki details add kr dein.",billing,1,0
+2,"Ye nail polish maroon shade mein bhi milti hai?",other,0,0
+3,"Ye blender ka jug base par lock kaise hota hai",product_help,0,0
+4,"Bhai 2bara otp aya aur dono dafa charge ho gya, extra wapis kro",billing,1,0
+5,"printer se prnt adha nklta h koi seting btao na.",product_help,1,0
+6,"Parcel ko 2bra bhj do courier se aaj wapas chala gaya tha",delivery,1,0
+7,"size galat nikla hai, mujhe exchange nahi paise wapas chahiye.",billing,0,0
+8,"Mehnga cover tha lekin silai 1 din mein khul gaiii",complaint,1,0
+9,"Rider cash mang rha h lekin app pe amnt dedct show ho rha h",billing,1,1
+10,"Pahli bar liya aur itnaaa bura experince hua",complaint,1,0
+11,"is bar nwi collection kis din launch horhi h",other,1,0
+12,"yr ye kya scene h, rider ne badtameezi se call kaati aur ab prcl ka kuch pta nhi",delivery,1,1
+13,"Aap ke page par original likha tha lekin jo cheez mili uski quality bohat buri hai",complaint,0,0
+14,"Mere laptop mein Type C port hai, kya ye adapter kaam karega",product_help,0,0
+15,"Address change karna hai, abhi tak dispatch to nahi hua?",delivery,0,0
+16,"return wala packet 4 din se yhin pra h, na adjustmnt hui na koi lene aya",delivery,1,1
+17,"agar main chaar cups lun to wholesale rate laga denge?",other,0,0
+18,"Apky rep ne mujhy jhoota keh dia, ye koi bat hui??",complaint,1,0
+19,"Is watch me alrm set krna tha vid bhej skte ho",product_help,1,0
+20,"Har dafa machine ki settings badalne ko kehte hain, meri to aadhi zindagi isi par lag gayi hai",complaint,0,1
+21,"Hello apki shop mein wheelchair le ja skte hain ya sirf stairs hn?",other,1,0
+22,"Aap ke brand ki dealership lene ke liye kis se baat karni hogi?",other,0,0
+23,"kmal h, rider khula dbba de gya. packing aisi thi ya raste mein khola gya h?",complaint,1,1
+24,"Phone se connect ho jata hai magar awaz speaker se nahi aa rahi, kya setting karun?",product_help,0,0
+25,"2bra repair se aa gai aur phr wohi awaz, kia chk krte hain ap log?",complaint,1,1
+26,"A6a is clr ka btao kya rate h?",other,1,0
+27,"Pichli purchase par discount nahi mila tha. Ab purane customers wali offer mein mera naam aa sakta hai?",other,0,1
+28,"ordar mein jo bag mila uska zip pehle se khrab tha, v disappointed.",complaint,1,0
+29,"do shirts mangwai thi, doosri alag se aa rahi hai kya",delivery,0,0
+30,"Bank app mein aik hi purchase ki do deductions nazar aa rahi hain.",billing,0,0
+31,"App mein Urdu language ka option kidhar milta hai?",product_help,0,0
+32,"machine start karte waqt E4 aa raha hai, iska kya matlab hai",product_help,0,0
+33,"Jo security diposit diya tha wo kab tak milega??",billing,1,0
+34,"Clock ki battery badli hai, time dobara set karna bata dein.",product_help,0,0
+35,"tracking page kal se Multan dikha raha hai, parcel aage kab jayega?",delivery,0,0
+36,"salon mein appointment ke bawajood mujhe sab ke saamne zaleel kiya gaya",complaint,0,0
+37,"Main khud aa kar cheez dekhna chahta hun, outlet kis market mein hai?",other,0,0
+38,"Bachon wali dhoop ki topi ab tak restock hui hai?",other,0,0
+39,"NAHIII woh address purana hai rider ko naya address de do.",delivery,1,0
+40,"Pehli wash mein hi suit ka kapra sikur gaya, bohat mayoosi hui.",complaint,0,0
+41,"koi Eid wali deal chal rahi hai aaj kal?",other,0,0
+42,"aap ki nayi collection ki catalogue kahan se dekh sakti hun",other,0,0
+43,"Repair ke baad phir se kharcha maang rahe hain, pehla bill kis cheez ka tha",billing,0,1
+44,"Koi b2b discont h apky pas? bulk leni h chezen",other,1,0
+45,"Apne account ke wallet se paise bank mein nikal sakte hain?",billing,0,0
+46,"kal parcel wapas gaya tha, ab na uski khabar hai na mere paise ka pata",billing,0,1
+47,"Transfer karte hi transaction declined ka error aa jata hai",billing,0,0
+48,"Sunday ko bhi aap ke parcels deliver hote hain?",delivery,0,0
+49,"Prcl hostel mein kis k pas chora h? guard keh rha usy nhi mila",delivery,1,0
+50,"aap ke staff ne jis lehje mein baat ki woh bilkul theek nahi tha.",complaint,0,0
+51,"advance bhej diya tha, ab kitni raqam deni hogi",billing,0,0
+52,"assalam o alaikum, jumma ko shop kitne baje khulti hai?",other,0,0
+53,"Pymnt cash pe select ki thi is mein online kaise change hogi?",billing,1,0
+54,"Acha ye installment ki agli qist kis tareekh ko deni hai",billing,0,0
+55,"Router 2bara on kia phr b net connect ni ho rha.",product_help,1,0
+56,"QR code scna hi nahi ho raha paise bhejne ke liye.",billing,1,0
+57,"Photo mein rang bohat acha lag raha tha, asal mein bilkul pheeka hai",complaint,0,0
+58,"Ye stand desk par fit bhi ho jayega? Chhote size ka stock hai aap ke paas?",other,0,1
+59,"bottle ka dhakkan toota hua nikla, packing bhi kaafi bekaar thi.",complaint,0,0
+60,"Kitni ajeeb service hai, app kehti hai pickup ho gaya aur godown wale mana kar rahe hain.",delivery,0,1
+61,"screen crack h, sirf glass milta h ya puri kit leni prti?",other,1,1
+62,"Box khali nikla hai, ab meri pymnt ka kya scene hai?",billing,1,1
+63,"Courier wala keh raha hai area service se bahar hai, mera order kaise milega?",delivery,0,0
+64,"Rider ko bol dein gate ki bajaye reception par de jaye.",delivery,0,0
+65,"is cream ke saath sunscreen pehle lagani hai ya baad mein?",product_help,0,0
+66,"lptp pr driver install krte hue screeen blank ho jati h, kya kru",product_help,1,0
+67,"Naya fan kabhi tez kabhi slow hota hai, ye normal feature hai ya kharabi?",product_help,0,1
+68,"Screen par paid aa raha hai magar receipt nahi hai aur order bhi gayab hai",billing,0,1
+69,"itne paise dene ke baad bhi kapre ki stitching bilkul ghatiya nikli",complaint,0,0
+70,"Teen dafa help desk se baat hui, har baar bas doosri jagah bhej dete hain",complaint,0,0
+71,"Earbuds mein 1 side halki awaz ari h, balance kidr se dekhun ya ye fault h?",product_help,1,1
+72,"Pehli dafa washing machine chala raha hun, detergent kahan dalna hota hai",product_help,0,0
+73,"ordar kahan pohncha h? tracking link open hi nahi hota",delivery,1,0
+74,"mjhy refund ki rakm abhi tk receive nahi hui",billing,1,0
+75,"Mra promo code aj bhi valid h ya pymnt fail hone se ofr chali gai?",other,1,1
+76,"Phone par discount ka wada tha, counter par sab mukar gaye. Aise kyun bulate hain logon ko?",complaint,0,1
+77,"Aaj lekar aana tha, ab itni raat ho gayi hai. Kal tak aa jayega?",delivery,0,0
+78,"A6a remote ka batry cover kese khulta h?",product_help,1,0
+79,"box mein guide nahi thi aur stand bhi tedha lag raha hai, pata nahi main ulta laga raha hun.",product_help,0,1
+80,"Bakwas serivce hai, itni calls ke bad bhi koi dhang se baat nhi krta.",complaint,1,0
+81,"Pymnt sms aya tha, app pe booking pndng h aur dispatch ka zkr ni. Ab saman ka kya hoga?",delivery,1,1
+82,"Aap internship ke liye fresh students ko lete hain",other,0,0
+83,"Rider samaan rakh ke chala gaya aur dabbe par paon ke nishan hain, ye kis tarah ki handling hai?",complaint,0,1
+84,"screen pr scratch aya hua h, protective film pe h ya used piece pakra dia mjhy?",complaint,1,1
+85,"Coupon lagaya tha magar bill mein poori qeemat aa rahi hai",billing,0,0
+86,"Wah kya premium finish hai, ek din mein sara paint utar gaya",complaint,0,0
+87,"mene pickup point select kia tha locatoin kidr h uski",delivery,1,0
+88,"Kal k lie dlvry reshedule krdo ghar pe koi nhi.",delivery,1,0
+89,"Acha gift wrapping bhi kar dete hain aap",other,0,0
+90,"achha is filter ko dho kar dobara laga sakte hain",product_help,0,0
+91,"mjhy gift hmpers ki pics chahiein poori range ki",other,1,0
+92,"Office band ho gaya hai, mera packet kal la sakte hain",delivery,0,0
+93,"Bhai mera area itna dur nhi hai, rider ko kitni dair lge gi?",delivery,1,0
+94,"Is mahine ki invoice email par bhej dein please.",billing,0,0
+95,"Yaar box kholte hi sheesha TUTA hua tha :/",complaint,1,0
+96,"Shpng ka sms 2 din pehle aya tha, cnsgnment no bhejna",delivery,1,0
+97,"bluetooh wala option nazar nh aa rha, model [MODEL_ID] h.",product_help,1,0
+98,"brnch kidr h apki johar town wali side pe",other,1,0
+99,"rider ne cash order par 500 rupay zyada liye, farq wapas chahiye.",billing,0,0
+100,"sale kb strt hogi insta pe bht hype hai.",other,1,0
+101,"naya set bhejne ki baat thi pr wallet mein kuch krdit aya hai, ye kya hua?",billing,1,1
+102,"Ghar mein kisi ko packet nahi mila, app delivered bol rahi hai. Advance bhi diya hua hai, ab kya karun?",delivery,0,1
+103,"Meri booking ka consignment number share kar denge?",delivery,0,0
+104,"Customer ki baat sune baghair chat close kar dena achaa tareeqa nahi hai.",complaint,0,0
+105,"Perfme ki smell 10 min bhi nhi tikti, bilkul fazul nikla",complaint,1,0
+106,"Itni mehngi machine hai aur dhulai ke beech ruk jati hai. Iska cycle aisa hi hota hai?",product_help,0,1
+107,"mjhy ye camra mobile se pair krna ni arha",product_help,1,0
+108,"mixer ki spd kam krny ka koi buton hai kya",product_help,1,0
+109,"naya charger garm bohattt ho rha h, ye fast charging ki waja h ya piece khrab?",product_help,1,1
+110,"bhai itni dair se try kr rha hn lock khul ni rha, aise hi atakta h ye?",product_help,1,1
+111,"Shop aa jaun to aap isay dekh lenge ya sirf naye samaan ki sale hoti hai wahan?",other,0,1
+112,"itni badtmizi krta h apka salesman, tameez hi nhi hai ussy",complaint,1,0
+113,"is camera ko WiFi ke baghair bhi use kar sakte hain?",product_help,0,0
+114,"kal card se checkout kiya tha, raqam kat gayi lekin receipt nahi bani.",billing,0,0
+115,"Payment pehle hi ho chuki hai, bas bata dein samaan kab niklega.",delivery,0,0
+116,"Yr purane set ka rate adjust ho skta h? woh ab on bhi nhi hota",other,1,1
+117,"Gift ke paise bhi de diye, event guzar gaya aur abhi tak dispatch wala status hi laga hua hai.",delivery,0,1
+118,"Yar 3 lene hain thora kam krdooo",other,1,0
+119,"Mry acct se paisy kty hi q jab booking confirm nhi ki?",billing,1,0
+120,"Discount ke bad bhi ttl amnt kam nahi hua yaar",billing,1,0

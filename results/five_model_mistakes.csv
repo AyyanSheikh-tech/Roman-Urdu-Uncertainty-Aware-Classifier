@@ -1,0 +1,6 @@
+ID,Message,Actual,Predicted,Confidence,Final Prediction,Correct,Accepted,Misspelled,Ambiguous
+20,"Har dafa machine ki settings badalne ko kehte hain, meri to aadhi zindagi isi par lag gayi hai",complaint,product_help,0.3579735020100042,product_help,False,True,0,1
+61,"screen crack h, sirf glass milta h ya puri kit leni prti?",other,product_help,0.33784714793366555,product_help,False,True,1,1
+99,"rider ne cash order par 500 rupay zyada liye, farq wapas chahiye.",billing,delivery,0.3179480606302855,delivery,False,True,0,0
+120,Discount ke bad bhi ttl amnt kam nahi hua yaar,billing,complaint,0.3141408116522657,complaint,False,True,1,0
+101,"naya set bhejne ki baat thi pr wallet mein kuch krdit aya hai, ye kya hua?",billing,complaint,0.3138702031544796,complaint,False,True,1,1

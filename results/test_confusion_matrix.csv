@@ -1,0 +1,6 @@
+Actual,billing,delivery,product_help,complaint,other
+billing,2,1,0,2,0
+delivery,1,2,0,2,0
+product_help,0,0,1,1,2
+complaint,0,1,1,3,0
+other,2,1,1,1,0

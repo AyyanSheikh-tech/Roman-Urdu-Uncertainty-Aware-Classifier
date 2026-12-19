@@ -1,0 +1,25 @@
+ID,Message,Actual,Predicted,Confidence,Final Prediction,Correct,Accepted,Misspelled,Ambiguous
+70,"Teen dafa help desk se baat hui, har baar bas doosri jagah bhej dete hain",complaint,complaint,0.30325014729252003,complaint,True,True,0,0
+9,Rider cash mang rha h lekin app pe amnt dedct show ho rha h,billing,billing,0.3051292643356143,billing,True,True,1,1
+64,Rider ko bol dein gate ki bajaye reception par de jaye.,delivery,delivery,0.2596702772962851,UNSURE,True,False,0,0
+61,"screen crack h, sirf glass milta h ya puri kit leni prti?",other,product_help,0.33784714793366555,product_help,False,True,1,1
+94,Is mahine ki invoice email par bhej dein please.,billing,billing,0.26517368647341794,UNSURE,True,False,0,0
+77,"Aaj lekar aana tha, ab itni raat ho gayi hai. Kal tak aa jayega?",delivery,complaint,0.28131293220742626,UNSURE,False,False,0,0
+78,A6a remote ka batry cover kese khulta h?,product_help,product_help,0.47532484685264065,product_help,True,True,1,0
+21,Hello apki shop mein wheelchair le ja skte hain ya sirf stairs hn?,other,delivery,0.256420838367653,UNSURE,False,False,1,0
+109,"naya charger garm bohattt ho rha h, ye fast charging ki waja h ya piece khrab?",product_help,other,0.2611114362572459,UNSURE,False,False,1,1
+101,"naya set bhejne ki baat thi pr wallet mein kuch krdit aya hai, ye kya hua?",billing,complaint,0.3138702031544796,complaint,False,True,1,1
+71,"Earbuds mein 1 side halki awaz ari h, balance kidr se dekhun ya ye fault h?",product_help,complaint,0.2539783101517985,UNSURE,False,False,1,1
+20,"Har dafa machine ki settings badalne ko kehte hain, meri to aadhi zindagi isi par lag gayi hai",complaint,product_help,0.3579735020100042,product_help,False,True,0,1
+90,achha is filter ko dho kar dobara laga sakte hain,product_help,other,0.30567849659772833,other,False,True,0,0
+86,"Wah kya premium finish hai, ek din mein sara paint utar gaya",complaint,complaint,0.26539031734565427,UNSURE,True,False,0,0
+91,mjhy gift hmpers ki pics chahiein poori range ki,other,complaint,0.2243380418015469,UNSURE,False,False,1,0
+76,"Phone par discount ka wada tha, counter par sab mukar gaye. Aise kyun bulate hain logon ko?",complaint,delivery,0.24796825592372648,UNSURE,False,False,0,1
+39,NAHIII woh address purana hai rider ko naya address de do.,delivery,complaint,0.2523154621129665,UNSURE,False,False,1,0
+11,is bar nwi collection kis din launch horhi h,other,billing,0.24921666785967017,UNSURE,False,False,1,0
+15,"Address change karna hai, abhi tak dispatch to nahi hua?",delivery,billing,0.2707578176308311,UNSURE,False,False,0,0
+99,"rider ne cash order par 500 rupay zyada liye, farq wapas chahiye.",billing,delivery,0.3179480606302855,delivery,False,True,0,0
+13,Aap ke page par original likha tha lekin jo cheez mili uski quality bohat buri hai,complaint,complaint,0.26796237526011946,UNSURE,True,False,0,0
+120,Discount ke bad bhi ttl amnt kam nahi hua yaar,billing,complaint,0.3141408116522657,complaint,False,True,1,0
+81,"Pymnt sms aya tha, app pe booking pndng h aur dispatch ka zkr ni. Ab saman ka kya hoga?",delivery,delivery,0.29262804205183124,UNSURE,True,False,1,1
+37,"Main khud aa kar cheez dekhna chahta hun, outlet kis market mein hai?",other,billing,0.24765233339657164,UNSURE,False,False,0,0

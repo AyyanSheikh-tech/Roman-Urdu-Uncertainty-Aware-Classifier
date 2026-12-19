@@ -1,0 +1,4 @@
+Model,Dataset,Raw Accuracy,Coverage,Selective Accuracy,Correct Auto-Routed / All,Wrong Auto-Routed / All,Human Review Rate
+Majority Class Baseline,Test,0.2083333333333333,1.0,0.2083333333333333,0.2083333333333333,0.7916666666666666,0.0
+Sentence Transformer + Logistic Regression,Test,0.3333333333333333,1.0,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0
+Uncertainty-Aware Classifier,Test,0.3333333333333333,0.375,0.3333333333333333,0.125,0.25,0.625
